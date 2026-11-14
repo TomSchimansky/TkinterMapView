@@ -1,8 +1,36 @@
+ <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./documentation_images/TkinterMapView_logo_dark.png">
+    <img src="./documentation_images/TkinterMapView_logo_light.png">
+  </picture>
+</p>
+
+<div align="center">
+  
+
 ![PyPI](https://img.shields.io/pypi/v/tkintermapview)
 ![PyPI - Downloads](https://img.shields.io/pypi/dm/tkintermapview?color=green&label=pip%20downloads)
+![Downloads](https://static.pepy.tech/personalized-badge/tkintermapview?period=total&units=international_system&left_color=grey&right_color=green&left_text=total%20downloads)
 ![PyPI - License](https://img.shields.io/pypi/l/customtkinter)
 
-# TkinterMapView - simple Tkinter map component
+---
+
+<a href="https://www.paypal.com/donate/?hosted_button_id=PTBUPDVGEGDRQ"><img src="documentation_images/paypal_donate_button.png" width=170 alt="Paypal donation button"></a>
+
+
+</div>
+
+---
+
+<div align="center">
+
+<h3>
+Additional Tutorials: https://customtkinter.tomschimansky.com/tutorial/tkintermapview
+</h3>
+
+</div>
+
+---
 
 ![](documentation_images/map_view_example.png)
 
@@ -23,15 +51,14 @@ https://user-images.githubusercontent.com/66446067/199613538-6be7bc5c-c88b-42d7-
 
 |`examples/map_with_customtkinter.py` on macOS
 
-You can also find more tutorials on the CustomTkinter documentation website:
+More examples and tutorials can also be found on:
 <div align="center">
 <h3>
-More Tutorials: https://customtkinter.tomschimansky.com/tutorial/tkintermapview
+Tutorials: https://customtkinter.tomschimansky.com/tutorial/tkintermapview
 </h3>
 </div>
 
 # Installation
-
 
 ```
 pip3 install tkintermapview
